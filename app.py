@@ -18,10 +18,7 @@ TEN_CONG_TY = "Tổng Công ty Cổ phần Bia - Rượu - Nước giải khát 
 TEN_BOT = "HABECO AI"
 TRANG_THAI = "Trợ lý AI · trả lời trong vài giây"
 LOI_CHAO = "Dạ chào quý khách, mình là HABECO AI, trợ lý AI chăm sóc khách hàng của Tổng Công ty Cổ phần Bia – Rượu – Nước giải khát Hà Nội (HABECO). Mình giải đáp thắc mắc về các chính sách đặt hàng, thanh toán, vận chuyển, đổi trả – hoàn tiền và bảo vệ thông tin cá nhân."
-CAU_HOI_GOI_Y = [
-    “HABECO hiện có những hình thức thanh toán nào?”，
-    “Thời gian và phí giao hàng được tính như thế nào? Tôi cần đáp ứng điều kiện gì để đặt hàng?”，
-    “Tôi có thể đổi trả sản phẩm trong những trường hợp nào?”,
+CAU_HOI_GOI_Y = [ “HABECO hiện có những hình thức thanh toán nào?”, “Thời gian và phí giao hàng được tính như thế nào? Tôi cần đáp ứng điều kiện gì để đặt hàng?”，“Tôi có thể đổi trả sản phẩm trong những trường hợp nào?”,
 ]
 GOI_Y_O_NHAP = "Nhắn tin"
 HOTLINE = "024.8888.1890"
